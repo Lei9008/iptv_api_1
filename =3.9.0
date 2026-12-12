@@ -7,7 +7,7 @@ Collecting python-dotenv
 Collecting charset_normalizer<4,>=2 (from requests)
   Downloading charset_normalizer-3.5.3-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
 Collecting idna<4,>=2.5 (from requests)
-  Downloading idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+  Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
 Collecting urllib3<3,>=1.26 (from requests)
   Using cached urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
 Collecting certifi>=2023.5.7 (from requests)
@@ -32,7 +32,7 @@ Collecting yarl<2.0,>=1.25.1 (from aiohttp)
   Using cached yarl-1.25.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (111 kB)
 Using cached requests-2.34.2-py3-none-any.whl (73 kB)
 Downloading charset_normalizer-3.5.3-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
-Downloading idna-3.21-py3-none-any.whl (69 kB)
+Downloading idna-3.22-py3-none-any.whl (70 kB)
 Using cached urllib3-2.8.0-py3-none-any.whl (135 kB)
 Using cached aiohttp-3.14.5-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (1.9 MB)
 Using cached async_timeout-5.0.1-py3-none-any.whl (6.2 kB)
@@ -48,4 +48,4 @@ Using cached propcache-0.5.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86
 Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
 Installing collected packages: urllib3, typing_extensions, python-dotenv, propcache, idna, frozenlist, charset_normalizer, certifi, attrs, async-timeout, aiohappyeyeballs, requests, multidict, aiosignal, yarl, aiohttp
 
-Successfully installed aiohappyeyeballs-2.7.1 aiohttp-3.14.5 aiosignal-1.4.0 async-timeout-5.0.1 attrs-26.1.0 certifi-2026.11.20 charset_normalizer-3.5.3 frozenlist-1.8.0 idna-3.21 multidict-7.1.0 propcache-0.5.4 python-dotenv-1.2.4 requests-2.34.2 typing_extensions-4.16.0 urllib3-2.8.0 yarl-1.25.1
+Successfully installed aiohappyeyeballs-2.7.1 aiohttp-3.14.5 aiosignal-1.4.0 async-timeout-5.0.1 attrs-26.1.0 certifi-2026.11.20 charset_normalizer-3.5.3 frozenlist-1.8.0 idna-3.22 multidict-7.1.0 propcache-0.5.4 python-dotenv-1.2.4 requests-2.34.2 typing_extensions-4.16.0 urllib3-2.8.0 yarl-1.25.1
