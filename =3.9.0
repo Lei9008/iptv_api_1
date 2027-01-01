@@ -19,7 +19,7 @@ Collecting aiosignal>=1.4.0 (from aiohttp)
 Collecting async-timeout<6.0,>=4.0 (from aiohttp)
   Using cached async_timeout-5.0.1-py3-none-any.whl.metadata (5.1 kB)
 Collecting attrs>=17.3.0 (from aiohttp)
-  Using cached attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+  Downloading attrs-26.2.0-py3-none-any.whl.metadata (10 kB)
 Collecting frozenlist>=1.1.1 (from aiohttp)
   Using cached frozenlist-1.8.0-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (20 kB)
 Collecting multidict<8.0,>=4.5 (from aiohttp)
@@ -41,11 +41,11 @@ Using cached yarl-1.25.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.
 Downloading python_dotenv-1.2.5-py3-none-any.whl (25 kB)
 Using cached aiohappyeyeballs-2.7.1-py3-none-any.whl (15 kB)
 Using cached aiosignal-1.4.0-py3-none-any.whl (7.5 kB)
-Using cached attrs-26.1.0-py3-none-any.whl (67 kB)
+Downloading attrs-26.2.0-py3-none-any.whl (70 kB)
 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
 Using cached frozenlist-1.8.0-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (219 kB)
 Using cached propcache-0.5.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (224 kB)
 Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
 Installing collected packages: urllib3, typing_extensions, python-dotenv, propcache, idna, frozenlist, charset_normalizer, certifi, attrs, async-timeout, aiohappyeyeballs, requests, multidict, aiosignal, yarl, aiohttp
 
-Successfully installed aiohappyeyeballs-2.7.1 aiohttp-3.14.5 aiosignal-1.4.0 async-timeout-5.0.1 attrs-26.1.0 certifi-2026.11.20 charset_normalizer-3.5.3 frozenlist-1.8.0 idna-3.22 multidict-7.1.0 propcache-0.5.4 python-dotenv-1.2.5 requests-2.34.2 typing_extensions-4.16.0 urllib3-2.8.1 yarl-1.25.1
+Successfully installed aiohappyeyeballs-2.7.1 aiohttp-3.14.5 aiosignal-1.4.0 async-timeout-5.0.1 attrs-26.2.0 certifi-2026.11.20 charset_normalizer-3.5.3 frozenlist-1.8.0 idna-3.22 multidict-7.1.0 propcache-0.5.4 python-dotenv-1.2.5 requests-2.34.2 typing_extensions-4.16.0 urllib3-2.8.1 yarl-1.25.1
